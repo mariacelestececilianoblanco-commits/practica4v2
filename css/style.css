@@ -1,0 +1,104 @@
+:root{
+    --main-color :#d3ad7f;
+    --black: #13131a;
+    --bg:#010103;
+    --border: .1rem solid rgba(255,255,255,.3);
+    --white: #fff;
+    --grey: #eee;
+    --parrafo: #ccc;
+    --color: #8a4b4b;
+    --red: #ff0000;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: "Roboto",sans-serif;
+    outline: none;
+    border: 0;
+}
+html{
+    font-size: 14px;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+header{ 
+    background: url(../img/fondo.png);
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    align-items: center;
+    height: 1000px;
+}
+header .navegation{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: .5rem 2rem;
+    height: 6rem;
+    padding: .9rem;
+    background-color: var(--white);
+    position: fixed;
+}
+header .navegation .logo img{
+    width: 30%;
+    align-items: center;
+    justify-content: space-between;
+}
+header .icons i{
+    color: var(--black);
+    padding: .3rem 2rem;
+}
+header h1{
+    font-size: 5rem;
+    /* text-transform: uppercase; */
+    color: var(--bg);
+    /* display: flex;
+    flex-direction: column; */
+    margin-top: 35rem;
+}
+p{
+    font-size: 2rem;
+    color: var(--bg);
+    /* display: flex;
+    flex-direction: column; */
+}
+.price{
+    color: var(--red);
+    font-size: 2rem;
+    padding: .5rem 0;
+}
+.price span{
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    font-weight: lighter;
+}
+.btn{
+    margin-top: 2rem;
+    display: inline-block;
+    padding: .9rem 3rem;
+    font-size: 1.9rem;
+    color: var(--white);
+    background: var(--red);
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+}
+.btn:hover{
+    letter-spacing: .2rem;
+}
+main .conoce_mas .content{
+    display: flex;
+align-items: center;
+    flex-direction: column;
+}
+main .conoce_mas .content span{
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+}
+main .conoce_mas .content h2{
+    font-size: 3rem;
+}
